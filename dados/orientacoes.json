@@ -1,0 +1,60 @@
+[
+  {
+    "nome": "Cândido Alfredo Carvalho de Lucena Filho",
+    "lattes": "6499209113947864",
+    "tipo": "mestrado",
+    "situacao": "andamento",
+    "quepe": false
+  },
+  {
+    "nome": "Leonardo Fajardo Grupioni",
+    "lattes": "4070076708573129",
+    "tipo": "mestrado",
+    "situacao": "andamento",
+    "quepe": true
+  },
+  {
+    "nome": "Flavio Fernandes Mahfouz",
+    "lattes": "4312564839728264",
+    "tipo": "iniciacao",
+    "situacao": "andamento",
+    "quepe": true
+  },
+  {
+    "nome": "Guilherme Almeida Coutinho",
+    "lattes": "9198518238765839",
+    "tipo": "iniciacao",
+    "situacao": "andamento",
+    "quepe": false
+  },
+  {
+    "nome": "Igor Gabriel Santos Simões",
+    "lattes": "9017146527598132",
+    "tipo": "iniciacao",
+    "situacao": "andamento",
+    "quepe": false
+  },
+  {
+    "nome": "Lana Oliveira da Silva Andrade",
+    "lattes": "2284957497279973",
+    "tipo": "iniciacao",
+    "situacao": "andamento",
+    "quepe": false
+  },
+  {
+    "nome": "Renato Corral Silva",
+    "lattes": "3489596756975906",
+    "tipo": "iniciacao",
+    "situacao": "andamento",
+    "quepe": false
+  },
+  {
+    "nome": "Daniel Yudi Cavanha Ashikaga",
+    "lattes": "1859115366422887",
+    "tipo": "iniciacao",
+    "situacao": "concluidas",
+    "quepe": false,
+    "inicio": 2025,
+    "fim": 2026
+  }
+]

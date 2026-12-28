@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="quepe" viewBox="0 0 36 30" aria-hidden="true" fill="currentColor">
+          <path d="M6 16 1 10Q0 7 4 6L16 2Q18 1 20 2L32 6Q36 7 35 10L30 16V21Q18 17 6 21Z"/>
+          <path d="M6 22Q18 18 30 22Q27 29 18 29T6 22" fill="#091e36"/>
+          <path d="M7 17Q18 14 29 17" stroke="#e9bc60" stroke-width="2" fill="none"/>
+          <path d="m18 5 1.5 3.3 3.6.4-2.7 2.5.7 3.5-3.1-1.8-3.1 1.8.7-3.5-2.7-2.5 3.6-.4Z" fill="#e9bc60"/>
+        </svg>

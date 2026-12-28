@@ -1,0 +1,530 @@
+[
+    {
+        "tipo":  "congressos",
+        "ano":  2026,
+        "titulo":  "Redes de Kolmogorov-Arnold para Mapeamento de Suscetibilidade a Deslizamentos: Extração de Equação Simbólica a partir do Desastre de São Sebastião",
+        "autores":  "LUCENA FILHO, CÂNDIDO ALFREDO CARVALHO DE; ALMEIDA, FELIPE VALENCIA DE.",
+        "veiculo":  "In: Workshop de Computação Aplicada à Gestão do Meio Ambiente e Recursos Naturais, 2026, Brasil. Anais do XVII Workshop de Computação Aplicada à Gestão do Meio Ambiente e Recursos Naturais (WCAMA 2026), 2026. p. 254.",
+        "doi":  "https://doi.org/10.5753/wcama.2026.23955"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2026,
+        "titulo":  "Designing a Big Data Architecture for Offshore Oil and Gas Production Systems",
+        "autores":  "ALMEIDA, FELIPE; ALSINA CHOQUE MANSILLA, LUCY; MARUYAMA, NEWTON; GOMI, EDSON; RIBEIRO MACHADO DA SILVA, VINICIUS; MARTINS, THIAGO.",
+        "veiculo":  "In: ASME 2026 45th International Conference on Ocean, Offshore and Arctic Engineering, 2026, Tokyo. Volume 1: Offshore Technology, 2026.",
+        "doi":  "https://doi.org/10.1115/OMAE2026-182235"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2026,
+        "titulo":  "TinyML for Fault Detection in Rotating Machinery: A Post-Training Quantization Assessment on the MAFAULDA Dataset",
+        "autores":  "CARVALHO DE LUCENA FILHO, CÂNDIDO ALFREDO; VALENCIA DE ALMEIDA, FELIPE.",
+        "veiculo":  "In: Brazilian eScience Workshop, 2026, Brasil. Anais do XX Brazilian e-Science Workshop (BreSci 2026), 2026. p. 33.",
+        "doi":  "https://doi.org/10.5753/bresci.2026.249387"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2026,
+        "titulo":  "Um Pipeline Explicável de Ciência de Dados para Detecção de Ataques em Redes IIoT/WSN com Simulação, Validação Inter-Topológica e Avaliação Complementar",
+        "autores":  "SEBASTIÃO, OSVALDO LÓ NUNES; GRUPIONI, LEONARDO FAJARDO; CALADO, MATEUS PADOCA; EDUARDO, JOSÉ DOS SANTOS; VALENCIA DE ALMEIDA, FELIPE; ALMEIDA JÚNIOR, JORGE RADY DE.",
+        "veiculo":  "In: Brazilian eScience Workshop, 2026, Brasil. Anais do XX Brazilian e-Science Workshop (BreSci 2026), 2026. p. 49.",
+        "doi":  "https://doi.org/10.5753/bresci.2026.249405"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2026,
+        "titulo":  "Optimizing Matrix Multiplication on FPGAs using Spatial Parallelism and High-Level Synthesis",
+        "autores":  "GIMENEZ, HENRIQUE GREGORY; MIDORIKAWA, EDSON TOSHIMI; ALMEIDA, FELIPE VALENCIA DE; SATO, LIRIA MATSUMOTO.",
+        "veiculo":  "In: Escola Regional de Alto Desempenho de São Paulo, 2026, Brasil. Anais da XVII Escola Regional de Alto Desempenho de São Paulo (ERAD-SP 2026), 2026. p. 53.",
+        "doi":  "https://doi.org/10.5753/eradsp.2026.30660"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2026,
+        "titulo":  "An HLS-Based Hardware Accelerator for ML-KEM Polynomial Operations",
+        "autores":  "GIMENEZ, HENRIQUE GREGORY; MIDORIKAWA, EDSON TOSHIMI; ALMEIDA, FELIPE VALÊNCIA DE; PAIVA, THALES B.",
+        "veiculo":  "In: Anais Estendidos do Simpósio Brasileiro de Cibersegurança, 2026, Brasil. Anais Estendidos do XXVI Simpósio Brasileiro de Cibersegurança (SBSeg 2026), 2026. p. 358.",
+        "doi":  "https://doi.org/10.5753/sbseg_estendido.2026.29274"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2026,
+        "titulo":  "Adversarial Attacks as a Diagnostic Tool for a Mining Detection Network in the Brazilian Legal Amazon",
+        "autores":  "GRUPIONI, LEONARDO FAJARDO; SANTOS, GABRIEL STEPHANO; CUGNASCA, PAULO SÉRGIO; ALMEIDA, FELIPE VALENCIA DE.",
+        "veiculo":  "In: Anais Estendidos do Simpósio Brasileiro de Cibersegurança, 2026, Brasil. Anais Estendidos do XXVI Simpósio Brasileiro de Cibersegurança (SBSeg 2026), 2026. p. 991.",
+        "doi":  "https://doi.org/10.5753/sbseg_estendido.2026.33861"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2026,
+        "titulo":  "From Code to RTL: A Methodology for Analyzing the HLS Hardware Generation Process",
+        "autores":  "GIMENEZ, HENRIQUE GREGORY; MIDORIKAWA, EDSON TOSHIMI; ALMEIDA, FELIPE VALENCIA DE; SATO, LIRIA MATSUMOTO.",
+        "veiculo":  "In: Simpósio em Sistemas Computacionais de Alto Desempenho, 2026, Brasil. Anais do XXVII Simpósio em Sistemas Computacionais de Alto Desempenho (SSCAD 2026), 2026. p. 126.",
+        "doi":  "https://doi.org/10.5753/sscad.2026.34690"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2026,
+        "titulo":  "Explainable Assessment of the Zero-Shot Portability of a Bayesian IDS in FANETs",
+        "autores":  "SEBASTIÃO, OSVALDO LO NUNES; DE ALMEIDA, FELIPE VALENCIA; DE ALMEIDA JUNIOR, JORGE RADY.",
+        "veiculo":  "In: 2026 Symposium on Internet of Things (SIoT), 2026, Campinas. 2026 Symposium on Internet of Things (SIoT), 2026. p. 1.",
+        "doi":  "https://doi.org/10.1109/SIoT73132.2026.11792467"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2026,
+        "titulo":  "Topology-Aware Bayesian Detection of Cyberattacks in WSN-Based IIoT",
+        "autores":  "SEBASTIÃO, OSVALDO LO NUNES; DE ALMEIDA, FELIPE VALENCIA; DE ALMEIDA JUNIOR, JORGE RADY.",
+        "veiculo":  "In: 2026 Symposium on Internet of Things (SIoT), 2026, Campinas. 2026 Symposium on Internet of Things (SIoT), 2026. p. 1.",
+        "doi":  "https://doi.org/10.1109/SIoT73132.2026.11792476"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2026,
+        "titulo":  "High-Level Synthesis-Based Hardware Acceleration of Ascon Lightweight Cryptography for IoT Devices",
+        "autores":  "GIMENEZ, HENRIQUE GREGORY; DE ALMEIDA, FELIPE VALENCIA; HAYASHI, VICTOR TAKASHI.",
+        "veiculo":  "In: 2026 Symposium on Internet of Things (SIoT), 2026, Campinas. 2026 Symposium on Internet of Things (SIoT), 2026. p. 1.",
+        "doi":  "https://doi.org/10.1109/SIoT73132.2026.11792507"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2025,
+        "titulo":  "Especificação de um Experimento de Ciência de Dados para Análise de Áreas Contaminadas",
+        "autores":  "QUILLE, ROSA VIRGINIA ENCINAS; VIEIRA, GABRIELA DOS SANTOS LUCHETTI; FREITAS, LEANDRO GOMES DE; CORRÊA, PEDRO LUIZ PIZZIGATTI; SOUZA, SOLANGE NICE ALVES DE; BARBOSA, ALEXANDRE MUSELLI; ALMEIDA, FELIPE VALENCIA DE.",
+        "veiculo":  "In: Workshop de Computação Aplicada à Gestão do Meio Ambiente e Recursos Naturais, 2025, Brasil. Anais do XVI Workshop de Computação Aplicada à Gestão do Meio Ambiente e Recursos Naturais (WCAMA 2025), 2025. p. 316.",
+        "doi":  "https://doi.org/10.5753/wcama.2025.9385"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2025,
+        "titulo":  "Dataset de Poços de Monitoramento de Gases da USP Leste",
+        "autores":  "QUILLE, ROSA VIRGINIA ENCINAS; VIEIRA, GABRIELA DOS SANTOS LUCHETTI; FREITAS, LEANDRO GOMES DE; CORRÊA, PEDRO LUIZ PIZZIGATTI; SOUZA, SOLANGE NICE ALVES DE; BARBOSA, ALEXANDRE MUSELLI; ALMEIDA, FELIPE VALENCIA DE.",
+        "veiculo":  "In: Workshop de Computação Aplicada à Gestão do Meio Ambiente e Recursos Naturais, 2025, Brasil. Anais do XVI Workshop de Computação Aplicada à Gestão do Meio Ambiente e Recursos Naturais (WCAMA 2025), 2025. p. 352.",
+        "doi":  "https://doi.org/10.5753/wcama.2025.9398"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2025,
+        "titulo":  "Análise de IA Explicável na Detecção de Gases nos Solos",
+        "autores":  "ALMEIDA, FELIPE VALENCIA DE; QUILLE, ROSA VIRGINIA ENCINAS; MONTEIRO, DANIELLE; FREITAS, LEANDRO GOMES DE; CORRÊA, PEDRO LUIZ PIZZIGATTI.",
+        "veiculo":  "In: Brazilian eScience Workshop, 2025, Brasil. Anais do XIX Brazilian e-Science Workshop (BRESCI 2025), 2025. p. 121.",
+        "doi":  "https://doi.org/10.5753/bresci.2025.248241"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2025,
+        "titulo":  "Exploratory Analysis of Spatiotemporal Patterns in Meteorological Data",
+        "autores":  "QUILLE, ROSA VIRGINIA ENCINAS; ALMEIDA, FELIPE VALENCIA DE; MONTEIRO, DANIELLE; CORRÊA, PEDRO LUIZ PIZZIGATTI.",
+        "veiculo":  "In: Brazilian eScience Workshop, 2025, Brasil. Anais do XIX Brazilian e-Science Workshop (BRESCI 2025), 2025. p. 89.",
+        "doi":  "https://doi.org/10.5753/bresci.2025.248219"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2025,
+        "titulo":  "Impactos da Formação no Ensino Médio e da Pandemia de Covid-19 no Desempenho de Estudantes de Engenharia",
+        "autores":  "REZENDE DE FIGUEIREDO OLIVEIRA, ANDRÉ; SILVA REZENDE DE FIGUEIREDO, ALINE RAFAEL; SATOSHI GOMI, EDSON; VALENCIA DE ALMEIDA, FELIPE; VACCARELLI COSTA, AUGUSTO; STEPHANO SANTOS, GABRIEL.",
+        "veiculo":  "In: Brasilian Congress of Engineering Education, 2025, Campinas. Proceedings of the LIII Brasilian Congress of Engineering Education, 2025.",
+        "doi":  "https://doi.org/10.37702/2175-957X.COBENGE.2025.6289"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2025,
+        "titulo":  "Extensão Universitária e Engenharia de Computação Aplicada: Desenvolvimento de Jogos Sérios para Estimular Habilidades em Pessoas com TEA",
+        "autores":  "VALENCIA DE ALMEIDA, FELIPE; SATOSHI GOMI, EDSON; REZENDE DE FIGUEIREDO OLIVEIRA, ANDRÉ; STEPHANO SANTOS, GABRIEL; VACCARELLI COSTA, AUGUSTO.",
+        "veiculo":  "In: Brasilian Congress of Engineering Education, 2025, Campinas. Proceedings of the LIII Brasilian Congress of Engineering Education, 2025.",
+        "doi":  "https://doi.org/10.37702/2175-957X.COBENGE.2025.6285"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2024,
+        "titulo":  "Aplicação de técnicas de Co-Teaching para Limpeza de Dados e Treinamento Robusto de Redes Neurais: um Estudo de Caso de Modelagem de Distribuição de Espécies",
+        "autores":  "MIYAJI, RENATO O.; ALMEIDA, FELIPE V. DE; CORRÊA, PEDRO L. P.",
+        "veiculo":  "In: Brazilian eScience Workshop, 2024, Brasil. Anais do XVIII Brazilian e-Science Workshop (BRESCI 2024), 2024. p. 16.",
+        "doi":  "https://doi.org/10.5753/bresci.2024.244114"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2023,
+        "titulo":  "Comparação de Classificadores de Aprendizado de Máquina para Modelagem de Distribuição de Espécies: um estudo de caso na Bacia Amazônica",
+        "autores":  "MIYAJI, RENATO O.; ALMEIDA, FELIPE V. DE; CORRÊA, PEDRO L. P.; RIZZO, LUCIANA V.; CALHEIROS, ALAN; TEIXEIRA, MÁRCIO.",
+        "veiculo":  "In: Workshop de Computação Aplicada à Gestão do Meio Ambiente e Recursos Naturais, 2023, Brasil. Anais do XIV Workshop de Computação Aplicada à Gestão do Meio Ambiente e Recursos Naturais (WCAMA 2023), 2023. p. 41.",
+        "doi":  "https://doi.org/10.5753/wcama.2023.229365"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2023,
+        "titulo":  "Aplicação de Técnicas de Confident Learning para Limpeza de Dados e Melhoria de Desempenho de Classificadores de Aprendizado de Máquina: um Estudo de Caso",
+        "autores":  "MIYAJI, RENATO O.; ALMEIDA, FELIPE V. DE; CORRÊA, PEDRO L. P.",
+        "veiculo":  "In: Simpósio Brasileiro de Banco de Dados, 2023, Brasil. Anais do XXXVIII Simpósio Brasileiro de Banco de Dados (SBBD 2023), 2023. p. 192.",
+        "doi":  "https://doi.org/10.5753/sbbd.2023.232175"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2023,
+        "titulo":  "Evaluating the Explainability of Machine Learning Classifiers: A case study of Species Distribution Modeling in the Amazon",
+        "autores":  "MIYAJI, RENATO OKABAYASHI; ALMEIDA, FELIPE VALENCIA; CORRÊA, PEDRO LUIZ PIZZIGATTI.",
+        "veiculo":  "In: Symposium on Knowledge Discovery, Mining and Learning, 2023, Brasil. Anais do XI Symposium on Knowledge Discovery, Mining and Learning (KDMiLe 2023), 2023. p. 49.",
+        "doi":  "https://doi.org/10.5753/kdmile.2023.232929"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2022,
+        "titulo":  "Análise FAIR dos repositórios de dados meteorológicos, poluentes atmosféricos e dados de fluxo na Floresta Amazônica",
+        "autores":  "ALMEIDA, FELIPE V. DE; MIYAJI, RENATO O.; BAUER, LUCAS O.; CORRÊA, PEDRO L. P.; RIZZO, LUCIANA V.",
+        "veiculo":  "In: Encontro Unificado de Computação do Piauí, 2022, Brasil. Anais do XV Encontro Unificado de Computação do Piauí (ENUCOMPI 2022), 2022. p. 23.",
+        "doi":  "https://doi.org/10.5753/enucompi.2022.222668"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2022,
+        "titulo":  "LabEAD AutoTest: Online Tests of Hardware Designs",
+        "autores":  "HAYASHI, VICTOR T.; RUGGIERO, WILSON V.; ALMEIDA, FELIPE V. DE.",
+        "veiculo":  "In: Simpósio Brasileiro de Segurança da Informação e de Sistemas Computacionais, 2022, Brasil. Anais Estendidos do XXII Simpósio Brasileiro de Segurança da Informação e de Sistemas Computacionais (SBSeg Estendido 2022), 2022. p. 95.",
+        "doi":  "https://doi.org/10.5753/sbseg_estendido.2022.227007"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2022,
+        "titulo":  "Meio Século de Evolução em uma Disciplina de Laboratório de Eletrônica Digital",
+        "autores":  "RANZINI, EDITH; VALENCIA DE ALMEIDA, FELIPE; TAKASHI HAYASHI, VICTOR; MARQUES CARRER, ALEXANDRE; DE FATIMA SALGUEIRO, MARIA; COSTA FERREIRA, DANIEL; ARAKAKI, REGINALDO; TOSHIMI MIDORIKAWA, EDSON; SERGIO CUGNASCA, PAULO.",
+        "veiculo":  "In: Congresso Brasileiro de Educação em Engenharia, 2022. Proceedings of the L Brasilian Congress of Engineering Education, 2022.",
+        "doi":  "https://doi.org/10.37702/COBENGE.2022.3996"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2022,
+        "titulo":  "Percepções de Discentes sobre o Aprendizado Ativo: Openlab de Laboratório Digital com simulador IoT",
+        "autores":  "TAKASHI HAYASHI, VICTOR; VALENCIA DE ALMEIDA, FELIPE; ARAKAKI, REGINALDO; TOSHIMI MIDORIKAWA, EDSON; SERGIO CUGNASCA, PAULO.",
+        "veiculo":  "In: Congresso Brasileiro de Educação em Engenharia, 2022. Proceedings of the L Brasilian Congress of Engineering Education, 2022.",
+        "doi":  "https://doi.org/10.37702/COBENGE.2022.3967"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2022,
+        "titulo":  "Notebook Based Learning (NBL): Aplicação de notebooks no processo de aprendizagem",
+        "autores":  "VALENCIA DE ALMEIDA, FELIPE; TAKASHI HAYASHI, VICTOR; ARAKAKI, REGINALDO; TOSHIMI MIDORIKAWA, EDSON; SERGIO CUGNASCA, PAULO.",
+        "veiculo":  "In: Congresso Brasileiro de Educação em Engenharia, 2022. Proceedings of the L Brasilian Congress of Engineering Education, 2022.",
+        "doi":  "https://doi.org/10.37702/COBENGE.2022.3966"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2022,
+        "titulo":  "Os Resultados de Sessões Abertas no Processo de Aprendizado em um Laboratório de Eletrônica Digital à Distância",
+        "autores":  "MARQUES CARRER, ALEXANDRE; VALENCIA DE ALMEIDA, FELIPE; TAKASHI HAYASHI, VICTOR; ARAKAKI, REGINALDO; TOSHIMI MIDORIKAWA, EDSON; SERGIO CUGNASCA, PAULO.",
+        "veiculo":  "In: Congresso Brasileiro de Educação em Engenharia, 2022. Proceedings of the L Brasilian Congress of Engineering Education, 2022.",
+        "doi":  "https://doi.org/10.37702/COBENGE.2022.4030"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2022,
+        "titulo":  "Convolutional architectures with LSTM and TCN to embolism classification: exploring dependency between data",
+        "autores":  "ZANINI, LUIZ G. K.; SILVA, ALDOMAR P. S.; ALMEIDA, FELIPE V. DE; MARQUES, FÁTIMA L. S. N.; COSTA, ANNA H. R.",
+        "veiculo":  "In: Encontro Nacional de Inteligência Artificial e Computacional, 2022, Brasil. Anais do XIX Encontro Nacional de Inteligência Artificial e Computacional (ENIAC 2022), 2022. p. 461.",
+        "doi":  "https://doi.org/10.5753/eniac.2022.227585"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2021,
+        "titulo":  "Laboratório Digital à Distância: Percepções de Docentes e Discentes",
+        "autores":  "ALMEIDA, FELIPE; HAYASHI, VICTOR TAKASHI; ARAKAKI, REGINALDO; MIDORIKAWA, EDSON; CUGNASCA, PAULO SÉRGIO; CANOVAS, SERGIO.",
+        "veiculo":  "In: Simpósio Brasileiro de Educação em Computação, 2021, Brasil. Anais do Simpósio Brasileiro de Educação em Computação (EDUCOMP 2021), 2021. p. 316.",
+        "doi":  "https://doi.org/10.5753/educomp.2021.14499"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2021,
+        "titulo":  "Experimento de modelagem de distribuição de espécies baseada em variáveis ambientais e de aerossóis na região próxima a Manaus (AM)",
+        "autores":  "DE ALMEIDA, FELIPE V.; BUENO, WESLLEY M.; MIYAJI, RENATO O.; CORRÊA, PEDRO L. P.",
+        "veiculo":  "In: Workshop de Computação Aplicada à Gestão do Meio Ambiente e Recursos Naturais, 2021, Brasil. Anais do XII Workshop de Computação Aplicada à Gestão do Meio Ambiente e Recursos Naturais (WCAMA 2021), 2021. p. 87.",
+        "doi":  "https://doi.org/10.5753/wcama.2021.15740"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2021,
+        "titulo":  "Interpolação espacial de variáveis ambientais e aerossóis na região da Bacia Amazônica próxima a Manaus-AM",
+        "autores":  "MIYAJI, RENATO O.; BAUER, LUCAS O.; FERRARI, VICTOR M.; DE ALMEIDA, FELIPE V.; CORRÊA, PEDRO L. P.; RIZZO, LUCIANA V.",
+        "veiculo":  "In: Workshop de Computação Aplicada à Gestão do Meio Ambiente e Recursos Naturais, 2021, Brasil. Anais do XII Workshop de Computação Aplicada à Gestão do Meio Ambiente e Recursos Naturais (WCAMA 2021), 2021. p. 97.",
+        "doi":  "https://doi.org/10.5753/wcama.2021.15741"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2021,
+        "titulo":  "Project Based Learning during the COVID-19 Pandemic: Experiment Reports of Initiatives in Computer Engineering",
+        "autores":  "HAYASHI, V. T.; ARAKAKI, R.; ALMEIDA, Felipe V.",
+        "veiculo":  "In: International Symposium on Project Approaches in Engineering Education; Active Learning in Engineering Education Workshop; International Conference on Active Learning in Engineering Education. (PAEE/ALE\u00272021), 2021, Braga. Proceedings of the PAEE/ALE’2021, International Conference on Active Learning in Engineering Education, 2021. v. 11.",
+        "doi":  "https://doi.org/10.5281/zenodo.5096410"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2021,
+        "titulo":  "LabBitcoin: FPGA IoT Testbed for Bitcoin Experiment with Energy Consumption",
+        "autores":  "HAYASHI, VICTOR T.; ALMEIDA, FELIPE V. DE; KOMO, ANDREA E.",
+        "veiculo":  "In: Anais Estendidos do Simpósio Brasileiro de Segurança da Informação e de Sistemas Computacionais, 2021, Brasil. Anais Estendidos do XXI Simpósio Brasileiro de Segurança da Informação e de Sistemas Computacionais (SBSeg Estendido 2021), 2021. p. 90.",
+        "doi":  "https://doi.org/10.5753/sbseg_estendido.2021.17344"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2021,
+        "titulo":  "Music Processing Experiment with Python Notebook and IoT App",
+        "autores":  "ALMEIDA, FELIPE; HAYASHI, VICTOR TAKASHI.",
+        "veiculo":  "In: XXXIX Simpósio Brasileiro de Telecomunicações e Processamento de Sinais, 2021. Anais do XXXIX Simpósio Brasileiro de Telecomunicações e Processamento de Sinais, 2021.",
+        "doi":  "https://doi.org/10.14209/sbrt.2021.1570731183"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2021,
+        "titulo":  "Os resultados de um laboratório de circuitos digitais remodelado para atividades práticas realizadas à distância, em tempo real, por imersão físico-virtual",
+        "autores":  "ARAKAKI, REGINALDO; VALENCIA DE ALMEIDA, FELIPE; TAKASHI HAYASHI, VICTOR; SERGIO CUGNASCA, PAULO; TOSHIMI MIDORIKAWA, EDSON.",
+        "veiculo":  "In: CONGRESSO BRASILEIRO DE EDUCAÇÃO EM ENGENHARIA, 2021. ANAIS do XLIX Congresso Brasileiro de Educação em Engenharia, 2021.",
+        "doi":  "https://doi.org/10.37702/COBENGE.2021.3565"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2021,
+        "titulo":  "Avaliação do oferecimento a distância de laboratório de eletrônica digital por meio de objetivos de aprendizagem e métricas do AVA",
+        "autores":  "ARAKAKI, REGINALDO; TAKASHI HAYASHI, VICTOR; VALENCIA DE ALMEIDA, FELIPE; SERGIO CUGNASCA, PAULO; TOSHIMI MIDORIKAWA, EDSON.",
+        "veiculo":  "In: CONGRESSO BRASILEIRO DE EDUCAÇÃO EM ENGENHARIA, 2021. ANAIS do XLIX Congresso Brasileiro de Educação em Engenharia, 2021.",
+        "doi":  "https://doi.org/10.37702/COBENGE.2021.3566"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2021,
+        "titulo":  "Dashboard IoT Remote Lab with MQTT Protocol",
+        "autores":  "HAYASHI, VICTOR TAKASHI; DE ALMEIDA, FELIPE VALENCIA; HARADA, LUCAS YUJI; HAYASHI, FABIO HIROTSUGU; ARAKAKI, REGINALDO.",
+        "veiculo":  "In: Anais Estendidos do Simpósio Brasileiro de Sistemas Multimídia e Web, 2021, Brasil. Anais Estendidos do XXVII Simpósio Brasileiro de Sistemas Multimídia e Web (WebMedia 2021), 2021. p. 67.",
+        "doi":  "https://doi.org/10.5753/webmedia_estendido.2021.17614"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2021,
+        "titulo":  "A Revolução Intangível no Ensino da Computação",
+        "autores":  "ALMEIDA, FELIPE V. DE; HAYASHI, VICTOR T.; ARAKAKI, REGINALDO.",
+        "veiculo":  "In: Simpósio Brasileiro de Informática na Educação, 2021, Brasil. Anais do XXXII Simpósio Brasileiro de Informática na Educação (SBIE 2021), 2021. p. 1077.",
+        "doi":  "https://doi.org/10.5753/sbie.2021.218480"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2021,
+        "titulo":  "Uso da Ferramenta Miro no Ensino a Distância: Um Estudo de Caso na Engenharia da Computação",
+        "autores":  "HAYASHI, V. T.; ALMEIDA, Felipe V.; ARAKAKI, REGINALDO.",
+        "veiculo":  "In: VI Congresso sobre Tecnologias na Educação, 2021. Anais do VI Congresso sobre Tecnologias na Educação, 2021.",
+        "doi":  null
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2021,
+        "titulo":  "Identificação de Áudio Vocaloid com Support Vector Machines: um Estudo de Caso da Hatsune Miku",
+        "autores":  "ALMEIDA, FELIPE V. DE; HAYASHI, VICTOR T.",
+        "veiculo":  "In: Simpósio Brasileiro de Computação Musical, 2021, Brasil. Anais do XVIII Simpósio Brasileiro de Computação Musical (SBCM 2021), 2021. p. 217.",
+        "doi":  "https://doi.org/10.5753/sbcm.2021.19451"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2021,
+        "titulo":  "Avaliação de Risco em um Laboratório Remoto IoT",
+        "autores":  "HAYASHI, VICTOR T.; ALMEIDA, FELIPE V. DE; KOMO, ANDREA E.",
+        "veiculo":  "In: Escola Regional de Redes de Computadores, 2021, Brasil. Anais da XIX Escola Regional de Redes de Computadores (ERRC 2021), 2021. p. 97.",
+        "doi":  "https://doi.org/10.5753/errc.2021.18549"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2021,
+        "titulo":  "Segurança em Internet das Coisas: Uma Revisão da Literatura",
+        "autores":  "HAYASHI, VICTOR T.; ALMEIDA, FELIPE V. DE; KOMO, ANDREA E.",
+        "veiculo":  "In: Escola Regional de Redes de Computadores, 2021, Brasil. Anais da XIX Escola Regional de Redes de Computadores (ERRC 2021), 2021. p. 103.",
+        "doi":  "https://doi.org/10.5753/errc.2021.18550"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2021,
+        "titulo":  "OKIoT: Simulador de Dispositivos de Internet das Coisas integrado com o Protocolo MQTT",
+        "autores":  "HAYASHI, FABIO HIROTSUGU; HAYASHI, VICTOR TAKASHI; ALMEIDA, FELIPE VALENCIA DE; ARAKAKI, REGINALDO.",
+        "veiculo":  "In: Workshops do Congresso Brasileiro de Informática na Educação, 2020, Brasil. Anais do X Workshops do Congresso Brasileiro de Informática na Educação (WCBIE 2021), 2021. p. 182.",
+        "doi":  "https://doi.org/10.5753/wcbie.2021.218486"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2020,
+        "titulo":  "DESAFIOS E OPORTUNIDADES PARA O ENSINO REMOTO DA DISCIPLINA DE LABORATÓRIO DE ELETRÔNICA DIGITAL",
+        "autores":  "TAKASHI HAYASHI, VICTOR; VALENCIA DE ALMEIDA, FELIPE; ARAKAKI, REGINALDO; TOSHIMI MIDORIKAWA, EDSON; SERGIO CUGNASCA, PAULO; ROBERTO DE MELLO CANOVAS, SERGIO.",
+        "veiculo":  "In: Brasilian Congress of Engineering Education, 2020. Proceedings of the XLVIII Brasilian Congress of Engineering Education, 2020.",
+        "doi":  "https://doi.org/10.37702/COBENGE.2020.3298"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2020,
+        "titulo":  "LabEAD: Laboratório Remoto para o Ensino de Engenharia",
+        "autores":  "HAYASHI, VICTOR; ALMEIDA, FELIPE; ARAKAKI, REGINALDO; TEIXEIRA, JULIO CARLOS; MARTINS, DANILO; MIDORIKAWA, EDSON; CUGNASCA, PAULO SÉRGIO; CANOVAS, SERGIO.",
+        "veiculo":  "In: Workshops do Congresso Brasileiro de Informática na Educação, 2020, Brasil. Anais dos Workshops do IX Congresso Brasileiro de Informática na Educação (WCBIE 2020), 2020. p. 187.",
+        "doi":  "https://doi.org/10.5753/cbie.wcbie.2020.187"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2019,
+        "titulo":  "Análise de desempenho de algoritmos para correção híbrida de sequências genômicas em ambiente de memória compartilhada e distribuída",
+        "autores":  "DE ALMEIDA, FELIPE V.; SATO, LIRIA M.; MIDORIKAWA, EDSON T.; TORRES, TATIANA T.",
+        "veiculo":  "In: XVIII Workshop em Desempenho de Sistemas Computacionais e de Comunicação, 2019, Belém. Anais do Workshop em Desempenho de Sistemas Computacionais e de Comunicação (WPerformance), 2019.",
+        "doi":  "https://doi.org/10.5753/wperformance.2019.6470"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2019,
+        "titulo":  "Análise de viabilidade de ferramenta para correção híbrida de sequências genômicas em ambiente de memória compartilhada com FPGA",
+        "autores":  "ALMEIDA, FELIPE; SATO, LIRIA; MIDORIKAWA, EDSON.",
+        "veiculo":  "In: XX Simpósio em Sistemas Computacionais de Alto Desempenho, 2019, Campo Grande. Anais do Simpósio em Sistemas Computacionais de Alto Desempenho (WSCAD), 2019. p. 430.",
+        "doi":  "https://doi.org/10.5753/wscad.2019.8688"
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2016,
+        "titulo":  "Investigations of Optical Aberrations in the THR1000 Monochromator",
+        "autores":  "ALMEIDA, F. V.; SEVERO, J. H. F.; RONCHI, G.",
+        "veiculo":  "In: Encontro de Física 2016 - Sociedade Brasileira de Física, 2016, Natal. XIII Brazilian Meeting on Plasma Physics, 2016.",
+        "doi":  null
+    },
+    {
+        "tipo":  "congressos",
+        "ano":  2016,
+        "titulo":  "Estudo do desempenho do espectrômetro THR1000 através de simulação no programa OSLO para traçado de raios",
+        "autores":  "ALMEIDA, Felipe V.; SEVERO, J. H. F.",
+        "veiculo":  "In: 24º Simpósio Internacional de Iniciação Científica e Tecnológica da USP, 2016, São Paulo. Publicações - SIICUSP, 2016.",
+        "doi":  null
+    },
+    {
+        "tipo":  "periodicos",
+        "ano":  2027,
+        "titulo":  "Ionizing radiation and cold plasma for post-harvest control of Sitophilus zeamais in maize: A biophysical approach with penalized logistic regression and generalised linear models",
+        "autores":  "DINIZ, VANESSA HELENA PIRES; SEVERO, JOSÉ HELDER FACUNDO; VALENCIA DE ALMEIDA, FELIPE; RIBEIRO, JULIANA DINIZ; CANAL, GUSTAVO PAGANINI; PIMENTEL, MARCO AURÉLIO GUERRA; MARTINS PARREIRAS, PATRÍCIA; BARBOSA, FRANCISCO VIDAL.",
+        "veiculo":  "JOURNAL OF STORED PRODUCTS RESEARCH, v. 120, p. 103219, 2027.",
+        "doi":  "https://doi.org/10.1016/j.jspr.2026.103219"
+    },
+    {
+        "tipo":  "periodicos",
+        "ano":  2026,
+        "titulo":  "Standardized ML and XAI Workflow for Presence-Only Species Distribution Modeling: A Case Study in the Amazon",
+        "autores":  "MIYAJI, RENATO OKABAYASHI; VALENCIA DE ALMEIDA, FELIPE; LUIZ PIZZIGATTI CORRÊA, PEDRO.",
+        "veiculo":  "IEEE Access, v. 14, p. 8344-8353, 2026.",
+        "doi":  "https://doi.org/10.1109/ACCESS.2026.3652949"
+    },
+    {
+        "tipo":  "periodicos",
+        "ano":  2026,
+        "titulo":  "Detecção de Garimpo na Amazônia com Visão Computacional e Redes Neurais Convolucionais",
+        "autores":  "GRUPIONI, LEONARDO FAJARDO; VALENCIA DE ALMEIDA, FELIPE; GALLOIS, THOMAS JEAN GEORGES; RANZINI, EDITH.",
+        "veiculo":  "Revista Eletrônica de Iniciação Científica em Computação, v. 24, p. 290-301, 2026.",
+        "doi":  "https://doi.org/10.5753/reic.2026.7570"
+    },
+    {
+        "tipo":  "periodicos",
+        "ano":  2025,
+        "titulo":  "Machine Learning for Plasma Disruption Prediction in TCABR",
+        "autores":  "NETO, VINÍCIUS M.; DE ALMEIDA, FELIPE V.; DE SÁ, WANDERLEY P.; SEVERO, JOSÉ H. F.",
+        "veiculo":  "IEEE Access, v. 13, p. 182902-182914, 2025.",
+        "doi":  "https://doi.org/10.1109/ACCESS.2025.3624389"
+    },
+    {
+        "tipo":  "periodicos",
+        "ano":  2025,
+        "titulo":  "Portal de Gestão e Qualidade de Dados em Big Data",
+        "autores":  "MIDEA, FLÁVIO; ALMEIDA, FELIPE; CORRÊA, PEDRO; CALHEIROS, ALAN.",
+        "veiculo":  "Revista Eletrônica de Iniciação Científica em Computação, v. 23, p. 235-243, 2025.",
+        "doi":  "https://doi.org/10.5753/reic.2025.5984"
+    },
+    {
+        "tipo":  "periodicos",
+        "ano":  2025,
+        "titulo":  "Evaluating the Landscape of AI in Ecology: A Systematic Review of Machine Learning for Species Distribution Models",
+        "autores":  "MIYAJI, RENATO OKABAYASHI; VALENCIA DE ALMEIDA, FELIPE; LUIZ PIZZIGATTI CORRÊA, PEDRO.",
+        "veiculo":  "IEEE Access, v. 13, p. 187658-187671, 2025.",
+        "doi":  "https://doi.org/10.1109/ACCESS.2025.3627876"
+    },
+    {
+        "tipo":  "periodicos",
+        "ano":  2024,
+        "titulo":  "Neural Networks Forecast Models Comparison for the Solar Energy Generation in Amazon Basin",
+        "autores":  "MARQUES, ANDRÉ LUÍS FERREIRA; TEIXEIRA, MÁRCIO JOSÉ; DE ALMEIDA, FELIPE VALENCIA; CORRÊA, PEDRO LUIZ PIZZIGATTI.",
+        "veiculo":  "IEEE Access, v. 12, p. 17915-17925, 2024.",
+        "doi":  "https://doi.org/10.1109/ACCESS.2024.3358339"
+    },
+    {
+        "tipo":  "periodicos",
+        "ano":  2023,
+        "titulo":  "Performance Analysis Method for Robotic Process Automation",
+        "autores":  "QUILLE, ROSA VIRGINIA ENCINAS; ALMEIDA, FELIPE VALENCIA DE; BORYCZ, JOSHUA; CORRÊA, PEDRO LUIZ PIZZIGATTI; FILGUEIRAS, LUCIA VILELA LEITE; MACHICAO, JEANETH; ALMEIDA, GUSTAVO MATHEUS DE; MIDORIKAWA, EDSON TOSHIMI; DEMUNER, VANESSA RAFAELA DE SOUZA; BEDOYA, JOHN ALEXANDER RAMIREZ; VAJGEL, BRUNA.",
+        "veiculo":  "Sustainability, v. 15, p. 3702, 2023.",
+        "doi":  "https://doi.org/10.3390/su15043702"
+    },
+    {
+        "tipo":  "periodicos",
+        "ano":  2023,
+        "titulo":  "Implementation of PjBL With Remote Lab Enhances the Professional Skills of Engineering Students",
+        "autores":  "HAYASHI, V.; DUTRA, J.; ALMEIDA, F.; ARAKAKI, R.; MIDORIKAWA, E.; CANOVAS, S.; CUGNASCA, P.; RUGGIERO, W.",
+        "veiculo":  "IEEE TRANSACTIONS ON EDUCATION, v. 66, p. 1-10, 2023.",
+        "doi":  "https://doi.org/10.1109/te.2023.3243532"
+    },
+    {
+        "tipo":  "periodicos",
+        "ano":  2023,
+        "titulo":  "The Development of Sustainable Engineering with PjBL during the COVID-19 Pandemic",
+        "autores":  "HAYASHI, VICTOR TAKASHI; ARAKAKI, REGINALDO; ALMEIDA, FELIPE VALENCIA DE; RUGGIERO, WILSON VICENTE.",
+        "veiculo":  "International Journal of Environmental Research and Public Health, v. 20, p. 4400, 2023.",
+        "doi":  "https://doi.org/10.3390/ijerph20054400"
+    },
+    {
+        "tipo":  "periodicos",
+        "ano":  2023,
+        "titulo":  "Architecture of a Data Portal for Publishing and Delivering Open Data for Atmospheric Measurement",
+        "autores":  "QUILLE, ROSA VIRGINIA ENCINAS; DE ALMEIDA, FELIPE VALENCIA; OHARA, MAURO YUJI; CORRÊA, PEDRO LUIZ PIZZIGATTI; DE FREITAS, LEANDRO GOMES; ALVES-SOUZA, SOLANGE NICE; DE ALMEIDA, JORGE RADY; DAVIS, MAGGIE; PRAKASH, GIRI.",
+        "veiculo":  "International Journal of Environmental Research and Public Health, v. 20, p. 5374, 2023.",
+        "doi":  "https://doi.org/10.3390/ijerph20075374"
+    },
+    {
+        "tipo":  "periodicos",
+        "ano":  2023,
+        "titulo":  "Detecting Favorite Topics in Computing Scientific Literature via Dynamic Topic Modeling",
+        "autores":  "ENCINASQUILLE, ROSA VIRGINIA ENCINAS; BARROS, JOSÉ MELÉNDEZ; JÚNIOR, MÁRCIO BARBADO; DE ALMEIDA, FELIPE VALENCIA; CORRÊA, PEDRO LUIZ PIZZIGATTI.",
+        "veiculo":  "IEEE Access, v. 11, p. 41535-41545, 2023.",
+        "doi":  "https://doi.org/10.1109/ACCESS.2023.3269660"
+    },
+    {
+        "tipo":  "periodicos",
+        "ano":  2023,
+        "titulo":  "HomeLab: Levando o Laboratório até a Residência do Aluno",
+        "autores":  "ALMEIDA, FELIPE VALENCIA DE; HAYASHI, VICTOR TAKASHI; CARRER, ALEXANDRE MARQUES; ARAKAKI, REGINALDO.",
+        "veiculo":  "Revista Brasileira de Informática na Educação (RBIE), v. 31, p. 712-730, 2023.",
+        "doi":  "https://doi.org/10.5753/rbie.2023.2807"
+    },
+    {
+        "tipo":  "periodicos",
+        "ano":  2023,
+        "titulo":  "Application of data science in the prediction of solar energy for the Amazon basin: a study case",
+        "autores":  "FERREIRA MARQUES, ANDRÉ LUIS; JOSÉ TEIXEIRA, MÁRCIO; VALENCIA DE ALMEIDA, FELIPE; PIZZIGATTI CORRÊA, PEDRO LUIZ.",
+        "veiculo":  "Clean Energy, v. 7, p. 1344-1355, 2023.",
+        "doi":  "https://doi.org/10.1093/ce/zkad065"
+    },
+    {
+        "tipo":  "periodicos",
+        "ano":  2022,
+        "titulo":  "Teaching Digital Electronics during the COVID-19 Pandemic via a Remote Lab",
+        "autores":  "VALENCIA DE ALMEIDA, FELIPE; HAYASHI, VICTOR TAKASHI; ARAKAKI, REGINALDO; MIDORIKAWA, EDSON; DE MELLO CANOVAS, SÉRGIO; CUGNASCA, PAULO SERGIO; CORRÊA, PEDRO LUIZ PIZZIGATTI.",
+        "veiculo":  "SENSORS, v. 22, p. 6944, 2022.",
+        "doi":  "https://doi.org/10.3390/s22186944"
+    },
+    {
+        "tipo":  "periodicos",
+        "ano":  2021,
+        "titulo":  "Percepções do Uso da Lousa Virtual Miro no Ensino a Distância: Colaboração na Engenharia da Computação respeitando a Privacidade",
+        "autores":  "HAYASHI, V. T.; ALMEIDA, F. V.; ARAKAKI, R.",
+        "veiculo":  "REVISTA TECNOLOGIAS NA EDUCAÇÃO, v. 35, p. 6, 2021.",
+        "doi":  null
+    },
+    {
+        "tipo":  "periodicos",
+        "ano":  2021,
+        "titulo":  "Spatial Interpolation of Air Pollutant and Meteorological Variables in Central Amazonia",
+        "autores":  "OKABAYASHI MIYAJI, RENATO; VALENCIA DE ALMEIDA, FELIPE; DE OLIVEIRA BAUER, LUCAS; MADUREIRA FERRARI, VICTOR; PIZZIGATTI CORRÊA, PEDRO LUIZ; VARANDA RIZZO, LUCIANA; PRAKASH, GIRI.",
+        "veiculo":  "Data, v. 6, p. 126, 2021.",
+        "doi":  "https://doi.org/10.3390/data6120126"
+    }
+]

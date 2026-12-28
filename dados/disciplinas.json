@@ -1,0 +1,37 @@
+[
+  {
+    "codigo": "PCS3100",
+    "pt": "Introdução à Engenharia de Computação",
+    "en": "Introduction to Computer Engineering",
+    "nivel": "Graduação",
+    "url": "https://uspdigital.usp.br/jupiterweb/obterDisciplina?nomdis=&sgldis=PCS3100"
+  },
+  {
+    "codigo": "PCS3115",
+    "pt": "Sistemas Digitais I",
+    "en": "Digital Systems I",
+    "nivel": "Graduação",
+    "url": "https://uspdigital.usp.br/jupiterweb/obterDisciplina?nomdis=&sgldis=PCS3115"
+  },
+  {
+    "codigo": "PCS3225",
+    "pt": "Sistemas Digitais II",
+    "en": "Digital Systems II",
+    "nivel": "Graduação",
+    "url": "https://uspdigital.usp.br/jupiterweb/obterDisciplina?nomdis=&sgldis=PCS3225"
+  },
+  {
+    "codigo": "PCS3335",
+    "pt": "Laboratório Digital A",
+    "en": "Digital Laboratory A",
+    "nivel": "Graduação",
+    "url": "https://uspdigital.usp.br/jupiterweb/obterDisciplina?nomdis=&sgldis=PCS3335"
+  },
+  {
+    "codigo": "PCS5916",
+    "pt": "Computação de Alto Desempenho e Aplicações",
+    "en": "High Performance Computing and Applications",
+    "nivel": "Pós-Graduação",
+    "url": "https://uspdigital.usp.br/janus/componente/catalogoDisciplinasInicial.jsf?action=3&sgldis=PCS5916"
+  }
+]

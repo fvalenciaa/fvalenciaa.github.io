@@ -1,0 +1,40 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 677 443" width="120" height="79">
+  <title>dreams</title>
+  <path fill="url(#cauda)" filter="url(#suave)" d="M154 207 C217 54 376 -15 551 10 C627 21 618 117 648 188 C688 273 688 318 615 318 C465 320 370 379 302 416 C273 432 250 400 224 372 C169 311 125 256 154 207 Z"/>
+  <path fill="url(#ouro)" d="M150 188 Q168 160 186 188 L210 249 Q213 258 223 258 H280 C300 258 307 281 291 295 L245 334 Q237 340 241 350 L254 392 C260 410 244 420 227 412 L175 381 Q168 376 160 381 L105 412 C87 420 71 408 78 389 L95 348 Q98 340 90 334 L44 295 C28 281 38 258 57 258 H112 Q122 258 125 249 Z"/>
+  <defs>
+    <linearGradient id="ouro" x1="30%" y1="0%" x2="65%" y2="100%">
+      <stop stop-color="#FFCF42"/>
+      <stop offset=".55" stop-color="#FFB407"/>
+      <stop offset="1" stop-color="#EF9406"/>
+    </linearGradient>
+    <linearGradient id="digitos" gradientUnits="userSpaceOnUse" x1="225" y1="287" x2="620" y2="165">
+      <stop stop-color="#123865"/>
+      <stop offset=".35" stop-color="#123865" stop-opacity=".96"/>
+      <stop offset=".78" stop-color="#123865" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#123865" stop-opacity=".28"/>
+    </linearGradient>
+    <filter id="suave" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <linearGradient id="cauda" gradientUnits="userSpaceOnUse" x1="225" y1="287" x2="607" y2="155">
+      <stop offset="0" stop-color="#FFE49A"/>
+      <stop offset="0.5" stop-color="#FFE49A" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#FFE49A" stop-opacity="0"/>
+    </linearGradient>
+    <path id="r0" d="M205 178 Q340 12 578 66"/>
+    <path id="r1" d="M241 209 Q361 68 594 114"/>
+    <path id="r2" d="M286 242 Q382 124 610 162"/>
+    <path id="r3" d="M319 281 Q403 180 626 210"/>
+    <path id="r4" d="M303 347 Q424 236 642 258"/>
+    <path id="r5" d="M294 412 Q445 292 658 306"/>
+  </defs>
+  <g fill="url(#digitos)" font-family="Consolas, monospace" font-size="46" font-weight="bold">
+    <text><textPath href="#r0" textLength="365" lengthAdjust="spacing">01100100</textPath></text>
+    <text><textPath href="#r1" textLength="365" lengthAdjust="spacing">01110010</textPath></text>
+    <text><textPath href="#r2" textLength="365" lengthAdjust="spacing">01100101</textPath></text>
+    <text><textPath href="#r3" textLength="365" lengthAdjust="spacing">01100001</textPath></text>
+    <text><textPath href="#r4" textLength="365" lengthAdjust="spacing">01101101</textPath></text>
+    <text><textPath href="#r5" textLength="365" lengthAdjust="spacing">01110011</textPath></text>
+  </g>
+</svg>

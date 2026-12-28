@@ -1,0 +1,61 @@
+﻿<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <script src="scripts/idioma.js"></script>
+  <title>Logic Circuits | Felipe Valencia de Almeida</title>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="icones/favicon.svg"/>
+  <link rel="stylesheet" href="estilos/estilo.css"/>
+  <script src="scripts/estrela.js" defer="defer"></script>
+</head>
+<body>
+  <header>
+    <button type="button" class="estrela-sonhos" aria-label="Hold the star for 3 seconds"><img src="icones/estrela-en.svg" width="120" height="79" alt="Shooting star with the word dreams in binary code"/></button>
+  <nav aria-label="Main navigation">
+    <a href="index-en.html">Home</a>
+    <a href="artigos-en.html">Papers</a>
+    <a href="disciplinas-en.html" aria-current="location">Courses</a>
+      <a href="orientacoes-en.html">Supervision</a>
+      <a href="oportunidades-en.html">Opportunities</a>
+      <a href="outros-en.html">Other</a>
+    </nav>
+    <div class="idiomas">
+      <a href="circuitos-logicos.html" lang="pt-BR" hreflang="pt-BR" title="Português"><img src="icones/br.svg" alt="Português"/></a>
+      <a href="circuitos-logicos-en.html" lang="en-US" hreflang="en-US" aria-current="true" title="English"><img src="icones/us.svg" alt="English"/></a>
+    </div>
+  </header>
+  <main>
+    <h1>Logic Circuits</h1>
+    <section class="logica" aria-labelledby="portas" hidden="hidden">
+      <h2 id="portas">Logic Gates</h2>
+      <div class="circuitos"></div>
+    </section>
+    <script src="scripts/portas.js" defer="defer"></script>
+    <section class="logica" aria-labelledby="blocos" hidden="hidden">
+      <h2 id="blocos">Combinational Blocks</h2>
+      <div class="blocos"></div>
+    </section>
+    <script src="scripts/blocos.js" defer="defer"></script>
+    <section class="logica" aria-labelledby="sequenciais" hidden="hidden">
+      <h2 id="sequenciais">Sequential Circuits</h2>
+      <div class="latches"></div>
+    </section>
+    <section class="logica" aria-labelledby="blocos-sequenciais" hidden="hidden">
+      <h2 id="blocos-sequenciais">Sequential Blocks</h2>
+      <div class="latches blocos-sequenciais"></div>
+    </section>
+    <script src="scripts/latches.js" defer="defer"></script>
+    <script src="scripts/flip-flops.js" defer="defer"></script>
+    <section class="logica" aria-labelledby="memorias" hidden="hidden">
+      <h2 id="memorias">Memories</h2>
+      <div class="latches memorias"></div>
+    </section>
+    <script src="scripts/memorias.js" defer="defer"></script>
+    <script src="scripts/secoes-circuitos.js" defer="defer"></script>
+  </main>
+</body>
+</html>
+
+
+

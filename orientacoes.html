@@ -1,0 +1,82 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <script src="scripts/idioma.js"></script>
+  <title>Orientações | Felipe Valencia de Almeida</title>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="icones/favicon.svg"/>
+  <link rel="stylesheet" href="estilos/estilo.css"/>
+  <script src="scripts/estrela.js" defer="defer"></script>
+</head>
+<body>
+  <header>
+    <button type="button" class="estrela-sonhos" aria-label="Segure a estrela por 3 segundos"><img src="icones/estrela.svg" width="120" height="79" alt="Estrela cadente com a palavra sonhos em código binário"/></button>
+  <nav aria-label="Navegação principal">
+    <a href="index.html">Início</a>
+    <a href="artigos.html">Artigos</a>
+    <a href="disciplinas.html">Disciplinas</a>
+      <a href="orientacoes.html" aria-current="page">Orientações</a>
+      <a href="oportunidades.html">Oportunidades</a>
+      <a href="outros.html">Outros</a>
+    </nav>
+    <div class="idiomas">
+      <a href="orientacoes.html" lang="pt-BR" hreflang="pt-BR" aria-current="true" title="Português"><img src="icones/br.svg" alt="Português"/></a>
+      <a href="orientacoes-en.html" lang="en-US" hreflang="en-US" title="English"><img src="icones/us.svg" alt="English"/></a>
+    </div>
+  </header>
+  <main class="orientacoes" id="topo">
+    <h1>Orientações</h1>
+    <figure class="turma">
+      <figcaption>Primeira geração de alunos</figcaption>
+      <img src="imagens/alunos1.png" width="1280" height="960" alt="Foto da primeira geração de alunos (1/2)"/>
+      <img src="imagens/alunos2.png" width="1280" height="785" alt="Foto da primeira geração de alunos (2/2)"/>
+    </figure>
+    <div class="situacao" role="radiogroup" aria-label="Situação das orientações">
+      <label><input type="radio" name="situacao" value="andamento" aria-controls="andamento" checked="checked" autocomplete="off"/><span>Em andamento (7)</span></label>
+      <label><input type="radio" name="situacao" value="concluidas" aria-controls="concluidas" autocomplete="off"/><span>Concluídas (1)</span></label>
+    </div>
+    <section id="andamento">
+    <section aria-labelledby="mestrado">
+      <h2 id="mestrado">Alunos de Mestrado</h2>
+      <ul class="alunos">
+        <li><a href="https://busca-cv-lattes.cnpq.br/curriculo/6499209113947864">Cândido Alfredo Carvalho de Lucena Filho</a></li>
+        <li><a href="https://busca-cv-lattes.cnpq.br/curriculo/4070076708573129"><svg xmlns="http://www.w3.org/2000/svg" class="quepe" viewBox="0 0 36 30" aria-hidden="true" fill="currentColor">
+          <path d="M6 16 1 10Q0 7 4 6L16 2Q18 1 20 2L32 6Q36 7 35 10L30 16V21Q18 17 6 21Z"/>
+          <path d="M6 22Q18 18 30 22Q27 29 18 29T6 22" fill="#091e36"/>
+          <path d="M7 17Q18 14 29 17" stroke="#e9bc60" stroke-width="2" fill="none"/>
+          <path d="m18 5 1.5 3.3 3.6.4-2.7 2.5.7 3.5-3.1-1.8-3.1 1.8.7-3.5-2.7-2.5 3.6-.4Z" fill="#e9bc60"/>
+        </svg>Leonardo Fajardo Grupioni</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="iniciacao">
+      <h2 id="iniciacao">Alunos de Iniciação Científica</h2>
+      <ul class="alunos">
+        <li><a href="https://busca-cv-lattes.cnpq.br/curriculo/4312564839728264"><svg xmlns="http://www.w3.org/2000/svg" class="quepe" viewBox="0 0 36 30" aria-hidden="true" fill="currentColor">
+          <path d="M6 16 1 10Q0 7 4 6L16 2Q18 1 20 2L32 6Q36 7 35 10L30 16V21Q18 17 6 21Z"/>
+          <path d="M6 22Q18 18 30 22Q27 29 18 29T6 22" fill="#091e36"/>
+          <path d="M7 17Q18 14 29 17" stroke="#e9bc60" stroke-width="2" fill="none"/>
+          <path d="m18 5 1.5 3.3 3.6.4-2.7 2.5.7 3.5-3.1-1.8-3.1 1.8.7-3.5-2.7-2.5 3.6-.4Z" fill="#e9bc60"/>
+        </svg>Flavio Fernandes Mahfouz</a></li>
+        <li><a href="https://busca-cv-lattes.cnpq.br/curriculo/9198518238765839">Guilherme Almeida Coutinho</a></li>
+        <li><a href="https://busca-cv-lattes.cnpq.br/curriculo/9017146527598132">Igor Gabriel Santos Simões</a></li>
+        <li><a href="https://busca-cv-lattes.cnpq.br/curriculo/2284957497279973">Lana Oliveira da Silva Andrade</a></li>
+        <li><a href="https://busca-cv-lattes.cnpq.br/curriculo/3489596756975906">Renato Corral Silva</a></li>
+      </ul>
+    </section>
+    </section>
+    <section id="concluidas">
+    <section aria-labelledby="iniciacao-concluidas">
+      <h2 id="iniciacao-concluidas">Alunos de Iniciação Científica</h2>
+      <ul class="alunos">
+        <li><a href="https://busca-cv-lattes.cnpq.br/curriculo/1859115366422887">Daniel Yudi Cavanha Ashikaga</a> <time datetime="2025">2025</time>-<time datetime="2026" style="margin-left: 0">2026</time></li>
+      </ul>
+    </section>
+    </section>
+  </main>
+</body>
+</html>
+
+
+
+
