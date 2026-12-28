@@ -13,7 +13,10 @@
   }
 
   const automatico = /^pt(-|$)/i.test(navigator.language) ? 'pt' : 'en';
-  const idioma = valido(manual) ? manual : valido(salvo) ? salvo : automatico;
+  // Só a entrada sem nome de arquivo negocia o idioma. Links diretos são estáveis.
+  const entrada = url.pathname.endsWith('/');
+  const preferido = valido(salvo) ? salvo : automatico;
+  const idioma = valido(manual) ? manual : entrada ? preferido : atual;
   const propagar = valido(manual) && (salvo !== manual || url.protocol === 'file:');
 
   if (valido(manual) && !propagar) url.searchParams.delete('lang');
